@@ -1,0 +1,4 @@
+Navigating to URL: https://dev.dh.cloudpublish.co.uk/dev-auth
+Current page URL: https://dev.dh.cloudpublish.co.uk/dev-auth
+Login form visible: true
+Filling in login form...
