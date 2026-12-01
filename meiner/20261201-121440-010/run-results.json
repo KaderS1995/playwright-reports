@@ -1,0 +1,1468 @@
+{
+  "started": "2026-12-01T10:14:45.239Z",
+  "ended": "2026-12-01T10:18:44.694Z",
+  "status": "passed",
+  "projects": [
+    {
+      "name": "chromium",
+      "metadata": {}
+    },
+    {
+      "name": "dh-dev",
+      "baseURL": "https://dev.dh.cloudpublish.co.uk/",
+      "metadata": {
+        "publisher": "dh",
+        "environment": "dev",
+        "requiresDevAuth": true
+      }
+    },
+    {
+      "name": "dh-staging",
+      "baseURL": "https://staging.dh.cloudpublish.co.uk/",
+      "metadata": {
+        "publisher": "dh",
+        "environment": "staging",
+        "requiresDevAuth": true
+      }
+    },
+    {
+      "name": "dh-live",
+      "baseURL": "https://elibrary.duncker-humblot.com/",
+      "metadata": {
+        "publisher": "dh",
+        "environment": "live",
+        "requiresDevAuth": false
+      }
+    },
+    {
+      "name": "meiner-dev",
+      "baseURL": "https://dev.meiner.cloudpublish.co.uk/",
+      "metadata": {
+        "publisher": "meiner",
+        "environment": "dev",
+        "requiresDevAuth": true
+      }
+    },
+    {
+      "name": "meiner-staging",
+      "baseURL": "https://staging.meiner.cloudpublish.co.uk/",
+      "metadata": {
+        "publisher": "meiner",
+        "environment": "staging",
+        "requiresDevAuth": true
+      }
+    },
+    {
+      "name": "meiner-live",
+      "baseURL": "https://meiner-elibrary.de/",
+      "metadata": {
+        "publisher": "meiner",
+        "environment": "live",
+        "requiresDevAuth": false
+      }
+    },
+    {
+      "name": "globe-dev",
+      "baseURL": "https://dev.globe.cloudpublish.co.uk/",
+      "metadata": {
+        "publisher": "globe",
+        "environment": "dev",
+        "requiresDevAuth": true
+      }
+    },
+    {
+      "name": "globe-staging",
+      "baseURL": "https://staging.globe.cloudpublish.co.uk/",
+      "metadata": {
+        "publisher": "globe",
+        "environment": "staging",
+        "requiresDevAuth": true
+      }
+    },
+    {
+      "name": "paction-dev",
+      "baseURL": "https://dev.paction.cloudpublish.co.uk/",
+      "metadata": {
+        "publisher": "paction",
+        "environment": "dev",
+        "requiresDevAuth": true
+      }
+    },
+    {
+      "name": "paction-staging",
+      "baseURL": "https://staging.paction.cloudpublish.co.uk/",
+      "metadata": {
+        "publisher": "paction",
+        "environment": "staging",
+        "requiresDevAuth": true
+      }
+    },
+    {
+      "name": "gsp-dev",
+      "baseURL": "https://dev.gsp.cloudpublish.co.uk/",
+      "metadata": {
+        "publisher": "gsp",
+        "environment": "dev",
+        "requiresDevAuth": true
+      }
+    },
+    {
+      "name": "123library-live",
+      "baseURL": "https://123library.org/",
+      "metadata": {
+        "publisher": "123library",
+        "environment": "live",
+        "requiresDevAuth": false
+      }
+    }
+  ],
+  "tests": [
+    {
+      "id": "f97ffc9d85f5712c83dc-ccde54c455d96191fdb2",
+      "caseId": "MEINER-001",
+      "title": "MEINER-001 | Developer authentication reaches the Meiner site",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:14:46.673Z",
+      "durationMs": 4449,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-1fb955006c650c267bb1",
+      "caseId": "MEINER-002",
+      "title": "MEINER-002 | Homepage logo is visible",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:14:52.201Z",
+      "durationMs": 4096,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-4da6a82685fa8ad7d12f",
+      "caseId": "MEINER-001-01",
+      "title": "MEINER-001-01 | Cookie notice can be accepted and stays dismissed",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:14:56.973Z",
+      "durationMs": 568,
+      "error": "",
+      "outcome": "skipped",
+      "attempts": 1,
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Not rerun because the configured attempt limit was reached for MEINER-001-01."
+        }
+      ]
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-00452764ae70a328ba7a",
+      "caseId": "MEINER-003-DE-EN",
+      "title": "MEINER-003-DE-EN | Homepage switches from German to English",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:14:57.590Z",
+      "durationMs": 5769,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-2e715b4014142228b4a6",
+      "caseId": "MEINER-003-EN-DE",
+      "title": "MEINER-003-EN-DE | Homepage switches from English to German",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:04.215Z",
+      "durationMs": 6239,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-59d40416e4a425c6f059",
+      "caseId": "MEINER-004-01",
+      "title": "MEINER-004-01 | Navigation opens Fachgebiete (Bücher)",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:11.190Z",
+      "durationMs": 5256,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-32f8ceeca3dc2c08857f",
+      "caseId": "MEINER-004-02",
+      "title": "MEINER-004-02 | Navigation opens Schriftenreihen",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:17.384Z",
+      "durationMs": 5309,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-423b7c6d77610d36f59b",
+      "caseId": "MEINER-004-03",
+      "title": "MEINER-004-03 | Navigation opens Zeitschriften",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:23.414Z",
+      "durationMs": 4712,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-0e088990e0fa17ba28b1",
+      "caseId": "MEINER-004-04",
+      "title": "MEINER-004-04 | Navigation opens Kollektionen",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:28.681Z",
+      "durationMs": 5368,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-ead6de5c342f35ef79b9",
+      "caseId": "MEINER-004-05",
+      "title": "MEINER-004-05 | Navigation opens Open Access",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:34.612Z",
+      "durationMs": 5821,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-97305346291e966d79cf",
+      "caseId": "MEINER-004-06",
+      "title": "MEINER-004-06 | Navigation opens Autoren & Herausgeber",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:41.150Z",
+      "durationMs": 5357,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-88f97872e85141f9ecfd",
+      "caseId": "MEINER-005-01",
+      "title": "MEINER-005-01 | Footer opens Kontakt",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:47.118Z",
+      "durationMs": 4823,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-b41103bb4bee0cf318e6",
+      "caseId": "MEINER-005-02",
+      "title": "MEINER-005-02 | Footer opens Nutzungsbedingungen",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:52.509Z",
+      "durationMs": 5199,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-ee361c986bda76f8fc7e",
+      "caseId": "MEINER-005-03",
+      "title": "MEINER-005-03 | Footer opens Cookie Richtlinie",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:58.286Z",
+      "durationMs": 5047,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-0d502eabd067b4ea1aaf",
+      "caseId": "MEINER-005-04",
+      "title": "MEINER-005-04 | Footer opens Datenschutzerklärung",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:16:03.872Z",
+      "durationMs": 5297,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-a3a54a96ec1df9587968",
+      "caseId": "MEINER-005-05",
+      "title": "MEINER-005-05 | Footer opens Impressum",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:16:09.854Z",
+      "durationMs": 5359,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-d9b192c1b263b7e87ffb",
+      "caseId": "MEINER-006-01",
+      "title": "MEINER-006-01 | Journal index opens from the main navigation",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:16:15.830Z",
+      "durationMs": 5067,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-59a66a277fef4991bdda",
+      "caseId": "MEINER-006-02",
+      "title": "MEINER-006-02 | Aptum journal page opens from the journal index",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:16:21.522Z",
+      "durationMs": 6114,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-c42450ea93e0b8abd7f9",
+      "caseId": "MEINER-007",
+      "title": "MEINER-007 | Open access book opens in the reader",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:16:28.350Z",
+      "durationMs": 6552,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-37fd7683a0c656cf84a1",
+      "caseId": "MEINER-008",
+      "title": "MEINER-008 | Open access publication PDF can be downloaded",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:16:36.179Z",
+      "durationMs": 8061,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-e50360160f282105e632",
+      "caseId": "MEINER-009",
+      "title": "MEINER-009 | Book reader exposes its table of contents",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:16:45.733Z",
+      "durationMs": 4070,
+      "error": "",
+      "outcome": "skipped",
+      "attempts": 1,
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "The selected staging book exposes no PDF outline and its detail accordion contains no table of contents. Meiner must identify a TOC-enabled title and expected control before this case can be implemented."
+        }
+      ]
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-94bb76962e809ed02f0c",
+      "caseId": "MEINER-010",
+      "title": "MEINER-010 | Search results show the query and search controls",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:16:50.658Z",
+      "durationMs": 6947,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-8903c7074b48ef9184f2",
+      "caseId": "MEINER-011",
+      "title": "MEINER-011 | Advanced search submits a metadata query",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:16:58.996Z",
+      "durationMs": 6378,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-b4a5a6c22cfa29437eef",
+      "caseId": "MEINER-012-01",
+      "title": "MEINER-012-01 | Customer login form opens",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:17:06.019Z",
+      "durationMs": 5272,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-eccab44a5e259e2897f9",
+      "caseId": "MEINER-012-02",
+      "title": "MEINER-012-02 | Invalid customer credentials are rejected",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:17:11.751Z",
+      "durationMs": 5783,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-41fbba761c181f574ae5",
+      "caseId": "MEINER-019-01",
+      "title": "MEINER-019-01 | Institutional sign-in form is available",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:17:18.251Z",
+      "durationMs": 5084,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-e1e4948de032c983e2df",
+      "caseId": "MEINER-022-01",
+      "title": "MEINER-022-01 | Forgotten-password form opens",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:17:24.141Z",
+      "durationMs": 5477,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-6bf28b344979b6f1a93f",
+      "caseId": "MEINER-027",
+      "title": "MEINER-027 | Authors and editors page opens",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:17:30.705Z",
+      "durationMs": 5062,
+      "error": "",
+      "outcome": "expected",
+      "attempts": 1,
+      "annotations": []
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-e6453a6cbd0f280e7f3e",
+      "caseId": "MEINER-012",
+      "title": "MEINER-012 | Customer login opens the account area",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:17:36.427Z",
+      "durationMs": 3499,
+      "error": "",
+      "outcome": "skipped",
+      "attempts": 1,
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "A dedicated Meiner customer account and the expected post-login page are not configured."
+        }
+      ]
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-ce195273c4ebb8e9ca78",
+      "caseId": "MEINER-013",
+      "title": "MEINER-013 | Customer can open My Library",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:17:40.491Z",
+      "durationMs": 3634,
+      "error": "",
+      "outcome": "skipped",
+      "attempts": 1,
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "A customer account and expected My Library contents are not configured."
+        }
+      ]
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-a20e032b4c481d1d0e2b",
+      "caseId": "MEINER-014",
+      "title": "MEINER-014 | Customer homepage shows the agreed account layout",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:17:44.718Z",
+      "durationMs": 3541,
+      "error": "",
+      "outcome": "skipped",
+      "attempts": 1,
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "The required account controls and customer fixture are not specified."
+        }
+      ]
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-efa86240b530fd2d1256",
+      "caseId": "MEINER-015",
+      "title": "MEINER-015 | Customer can read an entitled publication",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:17:48.951Z",
+      "durationMs": 3824,
+      "error": "",
+      "outcome": "skipped",
+      "attempts": 1,
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "A customer account and entitled publication fixture are not configured."
+        }
+      ]
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-4cabb37bfaf39a6f0200",
+      "caseId": "MEINER-016",
+      "title": "MEINER-016 | Customer can download an entitled publication",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:17:53.306Z",
+      "durationMs": 3766,
+      "error": "",
+      "outcome": "skipped",
+      "attempts": 1,
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "A customer account and downloadable entitlement fixture are not configured."
+        }
+      ]
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-febc3ae55d6d5308928a",
+      "caseId": "MEINER-017",
+      "title": "MEINER-017 | Customer can subscribe to a subject alert",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:17:57.611Z",
+      "durationMs": 4082,
+      "error": "",
+      "outcome": "skipped",
+      "attempts": 1,
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "The Meiner account role, subject fixture, expected alert behavior, and cleanup route are unconfirmed."
+        }
+      ]
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-e74d57b6c418e562c49a",
+      "caseId": "MEINER-018",
+      "title": "MEINER-018 | Customer can change and restore a password",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:18:02.659Z",
+      "durationMs": 4076,
+      "error": "",
+      "outcome": "skipped",
+      "attempts": 1,
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "A dedicated account and safe credential restoration procedure are required."
+        }
+      ]
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-74d02a5a83320c545126",
+      "caseId": "MEINER-019",
+      "title": "MEINER-019 | User can log in through Shibboleth",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:18:07.273Z",
+      "durationMs": 4017,
+      "error": "",
+      "outcome": "skipped",
+      "attempts": 1,
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "The institutional sign-in entry form is verified, but an approved Shibboleth test identity and identity-provider credentials are unavailable."
+        }
+      ]
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-e69ee084fb8379a3cfe3",
+      "caseId": "MEINER-020",
+      "title": "MEINER-020 | Institution is recognized through IP authentication",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:18:12.156Z",
+      "durationMs": 4057,
+      "error": "",
+      "outcome": "skipped",
+      "attempts": 1,
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "A test institution and authorized IP configuration with cleanup access are required."
+        }
+      ]
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-b43900666b86fa35ebba",
+      "caseId": "MEINER-021",
+      "title": "MEINER-021 | Librarian can open the librarian area",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:18:16.809Z",
+      "durationMs": 3756,
+      "error": "",
+      "outcome": "skipped",
+      "attempts": 1,
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "A dedicated Meiner librarian account and expected area permissions are not configured."
+        }
+      ]
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-122e248e07a59aa8f236",
+      "caseId": "MEINER-022",
+      "title": "MEINER-022 | Customer can request a forgotten-password reset",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:18:21.324Z",
+      "durationMs": 3476,
+      "error": "",
+      "outcome": "skipped",
+      "attempts": 1,
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "The reset form is verified, but submission requires a dedicated test email and the visible reCAPTCHA."
+        }
+      ]
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-1c20716de6d5e9910125",
+      "caseId": "MEINER-023",
+      "title": "MEINER-023 | Librarian can save and reopen a search",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:18:25.426Z",
+      "durationMs": 3585,
+      "error": "",
+      "outcome": "skipped",
+      "attempts": 1,
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "A librarian account, expected saved-search workflow, and cleanup behavior are required."
+        }
+      ]
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-6a6fc68e236325390093",
+      "caseId": "MEINER-024",
+      "title": "MEINER-024 | Account can save and remove supported publication types",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:18:29.593Z",
+      "durationMs": 4001,
+      "error": "",
+      "outcome": "skipped",
+      "attempts": 1,
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "An account and one verified fixture per Meiner-supported category are required."
+        }
+      ]
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-898cc6b90fd146faa277",
+      "caseId": "MEINER-025",
+      "title": "MEINER-025 | Subject-alert management action works",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:18:34.203Z",
+      "durationMs": 3939,
+      "error": "",
+      "outcome": "skipped",
+      "attempts": 1,
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "The workbook duplicates row 18 wording and does not define a distinct expected action."
+        }
+      ]
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-64ba37ddef70e186bacb",
+      "caseId": "MEINER-026",
+      "title": "MEINER-026 | Customer can change name and email",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:18:38.871Z",
+      "durationMs": 3895,
+      "error": "",
+      "outcome": "skipped",
+      "attempts": 1,
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "A dedicated account, replacement email, verification flow, and reset procedure are required."
+        }
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "id": "f97ffc9d85f5712c83dc-ccde54c455d96191fdb2",
+      "caseId": "MEINER-001",
+      "title": "MEINER-001 | Developer authentication reaches the Meiner site",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:14:46.673Z",
+      "durationMs": 4449,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-1fb955006c650c267bb1",
+      "caseId": "MEINER-002",
+      "title": "MEINER-002 | Homepage logo is visible",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:14:52.201Z",
+      "durationMs": 4096,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-4da6a82685fa8ad7d12f",
+      "caseId": "MEINER-001-01",
+      "title": "MEINER-001-01 | Cookie notice can be accepted and stays dismissed",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:14:56.973Z",
+      "durationMs": 568,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-00452764ae70a328ba7a",
+      "caseId": "MEINER-003-DE-EN",
+      "title": "MEINER-003-DE-EN | Homepage switches from German to English",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:14:57.590Z",
+      "durationMs": 5769,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-2e715b4014142228b4a6",
+      "caseId": "MEINER-003-EN-DE",
+      "title": "MEINER-003-EN-DE | Homepage switches from English to German",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:04.215Z",
+      "durationMs": 6239,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-59d40416e4a425c6f059",
+      "caseId": "MEINER-004-01",
+      "title": "MEINER-004-01 | Navigation opens Fachgebiete (Bücher)",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:11.190Z",
+      "durationMs": 5256,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-32f8ceeca3dc2c08857f",
+      "caseId": "MEINER-004-02",
+      "title": "MEINER-004-02 | Navigation opens Schriftenreihen",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:17.384Z",
+      "durationMs": 5309,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-423b7c6d77610d36f59b",
+      "caseId": "MEINER-004-03",
+      "title": "MEINER-004-03 | Navigation opens Zeitschriften",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:23.414Z",
+      "durationMs": 4712,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-0e088990e0fa17ba28b1",
+      "caseId": "MEINER-004-04",
+      "title": "MEINER-004-04 | Navigation opens Kollektionen",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:28.681Z",
+      "durationMs": 5368,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-ead6de5c342f35ef79b9",
+      "caseId": "MEINER-004-05",
+      "title": "MEINER-004-05 | Navigation opens Open Access",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:34.612Z",
+      "durationMs": 5821,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-97305346291e966d79cf",
+      "caseId": "MEINER-004-06",
+      "title": "MEINER-004-06 | Navigation opens Autoren & Herausgeber",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:41.150Z",
+      "durationMs": 5357,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-88f97872e85141f9ecfd",
+      "caseId": "MEINER-005-01",
+      "title": "MEINER-005-01 | Footer opens Kontakt",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:47.118Z",
+      "durationMs": 4823,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-b41103bb4bee0cf318e6",
+      "caseId": "MEINER-005-02",
+      "title": "MEINER-005-02 | Footer opens Nutzungsbedingungen",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:52.509Z",
+      "durationMs": 5199,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-ee361c986bda76f8fc7e",
+      "caseId": "MEINER-005-03",
+      "title": "MEINER-005-03 | Footer opens Cookie Richtlinie",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:15:58.286Z",
+      "durationMs": 5047,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-0d502eabd067b4ea1aaf",
+      "caseId": "MEINER-005-04",
+      "title": "MEINER-005-04 | Footer opens Datenschutzerklärung",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:16:03.872Z",
+      "durationMs": 5297,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-a3a54a96ec1df9587968",
+      "caseId": "MEINER-005-05",
+      "title": "MEINER-005-05 | Footer opens Impressum",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:16:09.854Z",
+      "durationMs": 5359,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-d9b192c1b263b7e87ffb",
+      "caseId": "MEINER-006-01",
+      "title": "MEINER-006-01 | Journal index opens from the main navigation",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:16:15.830Z",
+      "durationMs": 5067,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-59a66a277fef4991bdda",
+      "caseId": "MEINER-006-02",
+      "title": "MEINER-006-02 | Aptum journal page opens from the journal index",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:16:21.522Z",
+      "durationMs": 6114,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-c42450ea93e0b8abd7f9",
+      "caseId": "MEINER-007",
+      "title": "MEINER-007 | Open access book opens in the reader",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:16:28.350Z",
+      "durationMs": 6552,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-37fd7683a0c656cf84a1",
+      "caseId": "MEINER-008",
+      "title": "MEINER-008 | Open access publication PDF can be downloaded",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:16:36.179Z",
+      "durationMs": 8061,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-e50360160f282105e632",
+      "caseId": "MEINER-009",
+      "title": "MEINER-009 | Book reader exposes its table of contents",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:16:45.733Z",
+      "durationMs": 4070,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-94bb76962e809ed02f0c",
+      "caseId": "MEINER-010",
+      "title": "MEINER-010 | Search results show the query and search controls",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:16:50.658Z",
+      "durationMs": 6947,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-8903c7074b48ef9184f2",
+      "caseId": "MEINER-011",
+      "title": "MEINER-011 | Advanced search submits a metadata query",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:16:58.996Z",
+      "durationMs": 6378,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-b4a5a6c22cfa29437eef",
+      "caseId": "MEINER-012-01",
+      "title": "MEINER-012-01 | Customer login form opens",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:17:06.019Z",
+      "durationMs": 5272,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-eccab44a5e259e2897f9",
+      "caseId": "MEINER-012-02",
+      "title": "MEINER-012-02 | Invalid customer credentials are rejected",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:17:11.751Z",
+      "durationMs": 5783,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-41fbba761c181f574ae5",
+      "caseId": "MEINER-019-01",
+      "title": "MEINER-019-01 | Institutional sign-in form is available",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:17:18.251Z",
+      "durationMs": 5084,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-e1e4948de032c983e2df",
+      "caseId": "MEINER-022-01",
+      "title": "MEINER-022-01 | Forgotten-password form opens",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:17:24.141Z",
+      "durationMs": 5477,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-6bf28b344979b6f1a93f",
+      "caseId": "MEINER-027",
+      "title": "MEINER-027 | Authors and editors page opens",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "passed",
+      "expectedStatus": "passed",
+      "started": "2026-12-01T10:17:30.705Z",
+      "durationMs": 5062,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-e6453a6cbd0f280e7f3e",
+      "caseId": "MEINER-012",
+      "title": "MEINER-012 | Customer login opens the account area",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:17:36.427Z",
+      "durationMs": 3499,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-ce195273c4ebb8e9ca78",
+      "caseId": "MEINER-013",
+      "title": "MEINER-013 | Customer can open My Library",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:17:40.491Z",
+      "durationMs": 3634,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-a20e032b4c481d1d0e2b",
+      "caseId": "MEINER-014",
+      "title": "MEINER-014 | Customer homepage shows the agreed account layout",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:17:44.718Z",
+      "durationMs": 3541,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-efa86240b530fd2d1256",
+      "caseId": "MEINER-015",
+      "title": "MEINER-015 | Customer can read an entitled publication",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:17:48.951Z",
+      "durationMs": 3824,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-4cabb37bfaf39a6f0200",
+      "caseId": "MEINER-016",
+      "title": "MEINER-016 | Customer can download an entitled publication",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:17:53.306Z",
+      "durationMs": 3766,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-febc3ae55d6d5308928a",
+      "caseId": "MEINER-017",
+      "title": "MEINER-017 | Customer can subscribe to a subject alert",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:17:57.611Z",
+      "durationMs": 4082,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-e74d57b6c418e562c49a",
+      "caseId": "MEINER-018",
+      "title": "MEINER-018 | Customer can change and restore a password",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:18:02.659Z",
+      "durationMs": 4076,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-74d02a5a83320c545126",
+      "caseId": "MEINER-019",
+      "title": "MEINER-019 | User can log in through Shibboleth",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:18:07.273Z",
+      "durationMs": 4017,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-e69ee084fb8379a3cfe3",
+      "caseId": "MEINER-020",
+      "title": "MEINER-020 | Institution is recognized through IP authentication",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:18:12.156Z",
+      "durationMs": 4057,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-b43900666b86fa35ebba",
+      "caseId": "MEINER-021",
+      "title": "MEINER-021 | Librarian can open the librarian area",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:18:16.809Z",
+      "durationMs": 3756,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-122e248e07a59aa8f236",
+      "caseId": "MEINER-022",
+      "title": "MEINER-022 | Customer can request a forgotten-password reset",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:18:21.324Z",
+      "durationMs": 3476,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-1c20716de6d5e9910125",
+      "caseId": "MEINER-023",
+      "title": "MEINER-023 | Librarian can save and reopen a search",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:18:25.426Z",
+      "durationMs": 3585,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-6a6fc68e236325390093",
+      "caseId": "MEINER-024",
+      "title": "MEINER-024 | Account can save and remove supported publication types",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:18:29.593Z",
+      "durationMs": 4001,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-898cc6b90fd146faa277",
+      "caseId": "MEINER-025",
+      "title": "MEINER-025 | Subject-alert management action works",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:18:34.203Z",
+      "durationMs": 3939,
+      "error": ""
+    },
+    {
+      "id": "f97ffc9d85f5712c83dc-64ba37ddef70e186bacb",
+      "caseId": "MEINER-026",
+      "title": "MEINER-026 | Customer can change name and email",
+      "project": "meiner-staging",
+      "file": "tests\\Meiner\\MEINER_cases.spec.js",
+      "retry": 0,
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "started": "2026-12-01T10:18:38.871Z",
+      "durationMs": 3895,
+      "error": ""
+    }
+  ],
+  "errors": [],
+  "exclusions": [
+    [
+      "Publisher Admin",
+      "Administration coverage",
+      "Excluded from the current Meiner scope."
+    ],
+    [
+      "MEINER-001-01",
+      "Cookie notice acceptance",
+      "Not rerun because the five-attempt limit was already reached in the earlier run; its last recorded result passed."
+    ]
+  ]
+}
